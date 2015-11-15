@@ -1,6 +1,6 @@
 * **GroupIncome**
-* * Basic income amount
+  * Basic income amount
 * Member
-* * Name
-* * Max contribution
+  * Name
+  * Max contribution
 * Ledger
