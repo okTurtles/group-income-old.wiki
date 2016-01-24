@@ -19,3 +19,16 @@ Cycle.js Resources:
 - https://github.com/cyclejs/cycle-time-travel
 
 Alternatively, we could go full [Elm](http://elm-lang.org/), but that seems a bit overkill.
+
+#### Build system
+
+Although Browserify seems to have [some advantages as far as Node compatibility goes](https://mattdesl.svbtle.com/browserify-vs-webpack), Webpack seems to be winning people's favor. Since Webpack doesn't seem to have any *major* downsides, has received praise from various folks, and appears to be the favored choice by Vue.js, we'll be using it.
+
+Here are some useful Webpack resources:
+
+- https://github.com/petehunt/webpack-howto
+- http://vuejs.org/guide/application.html
+- https://medium.com/@housecor/browserify-vs-webpack-b3d7ca08a0a9
+- https://stackoverflow.com/questions/23605099/should-i-use-browserify-or-webpack-for-lazy-loading-of-dependancies-in-angular-1
+- http://soledadpenades.com/2015/02/20/webpack-vs-browserify/
+- https://medium.com/@dmikeyanderson/webpack-vs-browserify-by-the-numbers-c5472ba305c
