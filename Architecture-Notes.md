@@ -18,7 +18,7 @@ Cycle.js Resources:
 - https://github.com/vic/awesome-cyclejs
 - https://github.com/cyclejs/cycle-time-travel
 
-Alternatively, we could go full [Elm](http://elm-lang.org/), but that seems a bit overkill.
+Alternatively, we could go full [Elm](http://elm-lang.org/), but that seems a bit overkill and (at the moment) would hurt us more than it would help.
 
 #### Build system
 
