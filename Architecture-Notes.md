@@ -1,6 +1,14 @@
 ## Front End
 
-Recommended options:
+Written in JavaScript ES6. Uses [Cycle.js](http://cycle.js.org/) and/or [Vue.js](http://vuejs.org/).
 
-- Stick with JavaScript ES6 & use [Cycle.js](http://cycle.js.org/) + [Vue.js](http://blog.evanyou.me/2015/10/25/vuejs-re-introduction/) (seems better than going with [complexity of React](http://staltz.com/why-react-redux-is-an-inferior-paradigm.html))
-- Or, alternatively, go full [Elm](http://elm-lang.org/)
+Vue.js Resources:
+
+- http://blog.evanyou.me/2015/10/25/vuejs-re-introduction/
+
+Cycle.js Resources:
+
+- https://medium.com/@fkrautwald/plug-and-play-all-your-observable-streams-with-cycle-js-e543fc287872
+- http://staltz.com/why-react-redux-is-an-inferior-paradigm.html
+
+Alternatively, we could go full [Elm](http://elm-lang.org/), but that seems a bit overkill.
