@@ -5,6 +5,7 @@ Written in JavaScript ES6. Uses [Cycle.js](http://cycle.js.org/) and/or [Vue.js]
 Vue.js Resources:
 
 - http://blog.evanyou.me/2015/10/25/vuejs-re-introduction/
+- http://vuejs.org/guide/comparison.html
 
 Cycle.js Resources:
 
