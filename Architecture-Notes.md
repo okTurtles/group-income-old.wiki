@@ -24,7 +24,7 @@ Alternatively, we could go full [Elm](http://elm-lang.org/), but that seems a bi
 
 Although Browserify seems to have [some advantages as far as Node compatibility goes](https://mattdesl.svbtle.com/browserify-vs-webpack), Webpack seems to be winning people's favor. Since Webpack doesn't seem to have any *major* downsides, has received praise from various folks, doesn't require grunt/gulp, and appears to be the favored choice by Vue.js, we'll be using it.
 
-Here are some useful Webpack resources:
+Here are some useful Webpack resources and comparisons to Browserify that I used in helping me make this decision:
 
 - https://github.com/petehunt/webpack-howto
 - http://vuejs.org/guide/application.html
