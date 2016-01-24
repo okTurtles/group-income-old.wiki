@@ -2,7 +2,7 @@
 
 Written in JavaScript ES7 (for `async`/`await`; no callbacks!), converted with [Babel](https://babeljs.io/).
 
-Uses [Cycle.js](http://cycle.js.org/) and [Vue.js](http://vuejs.org/) frameworks.
+Uses [Vue.js](http://vuejs.org/) and (possibly) [Cycle.js](http://cycle.js.org/) frameworks.
 
 Vue.js Resources:
 
