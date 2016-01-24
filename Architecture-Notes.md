@@ -22,7 +22,7 @@ Alternatively, we could go full [Elm](http://elm-lang.org/), but that seems a bi
 
 #### Build system
 
-Although Browserify seems to have [some advantages as far as Node compatibility goes](https://mattdesl.svbtle.com/browserify-vs-webpack), Webpack seems to be winning people's favor. Since Webpack doesn't seem to have any *major* downsides, has received praise from various folks, and appears to be the favored choice by Vue.js, we'll be using it.
+Although Browserify seems to have [some advantages as far as Node compatibility goes](https://mattdesl.svbtle.com/browserify-vs-webpack), Webpack seems to be winning people's favor. Since Webpack doesn't seem to have any *major* downsides, has received praise from various folks, doesn't require grunt/gulp, and appears to be the favored choice by Vue.js, we'll be using it.
 
 Here are some useful Webpack resources:
 
