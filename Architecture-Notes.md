@@ -32,3 +32,7 @@ Here are some useful Webpack resources and comparisons to Browserify that I used
 - https://stackoverflow.com/questions/23605099/should-i-use-browserify-or-webpack-for-lazy-loading-of-dependancies-in-angular-1
 - http://soledadpenades.com/2015/02/20/webpack-vs-browserify/
 - https://medium.com/@dmikeyanderson/webpack-vs-browserify-by-the-numbers-c5472ba305c
+
+#### Misc. Useful Things
+
+- [Flexbox](http://tympanus.net/codrops/css_reference/flexbox/)
