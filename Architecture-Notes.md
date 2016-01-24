@@ -8,7 +8,7 @@ Vue.js Resources:
 
 - http://blog.evanyou.me/2015/10/25/vuejs-re-introduction/
 - http://vuejs.org/guide/comparison.html
-- http://vuejs.org/guide/application.html
+- http://vuejs.org/guide/application.html (contains notes on Babel + building with WebPack/Browserify)
 
 Cycle.js Resources:
 
