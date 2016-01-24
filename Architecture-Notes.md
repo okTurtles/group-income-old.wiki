@@ -1,6 +1,6 @@
 ## Front End
 
-Written in JavaScript ES7 (for `async`/`await`; no callbacks!). Uses [Cycle.js](http://cycle.js.org/) and/or [Vue.js](http://vuejs.org/).
+Written in JavaScript ES7 (for `async`/`await`; no callbacks!), converted with [Babel](https://babeljs.io/). Uses [Cycle.js](http://cycle.js.org/) and/or [Vue.js](http://vuejs.org/).
 
 Vue.js Resources:
 
