@@ -16,5 +16,6 @@ Cycle.js Resources:
 - https://medium.com/@fkrautwald/plug-and-play-all-your-observable-streams-with-cycle-js-e543fc287872
 - http://staltz.com/why-react-redux-is-an-inferior-paradigm.html
 - https://github.com/vic/awesome-cyclejs
+- https://github.com/cyclejs/cycle-time-travel
 
 Alternatively, we could go full [Elm](http://elm-lang.org/), but that seems a bit overkill.
