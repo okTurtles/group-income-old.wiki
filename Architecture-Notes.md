@@ -1,6 +1,6 @@
 We are focusing on a simplified version of GI first, and it will likely be released in a separate repo. The Front End stuff might apply to both the simple and the final version of GI.
 
-## Front End
+## Frontend
 
 Written in JavaScript ES7 (for `async`/`await`; no callbacks!), converted with [Babel](https://babeljs.io/).
 
@@ -39,8 +39,8 @@ Here are some useful Webpack resources and comparisons to Browserify that I used
 
 #### Testing
 
-- Back end tests are currently being done directly in Mocha
-- Front end tests can use [Nightmare](http://www.nightmarejs.org/) and/or [Karma](https://karma-runner.github.io) (which the `vue-cli` webpack demo gives an example of)
+- Backend tests are currently being done directly in Mocha
+- Frontend tests can use [Nightmare](http://www.nightmarejs.org/) and/or [Karma](https://karma-runner.github.io) (which the `vue-cli` webpack demo gives an example of)
 
 #### Misc. Useful Things
 
