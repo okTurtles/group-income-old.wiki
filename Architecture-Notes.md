@@ -39,6 +39,7 @@ Here are some useful Webpack resources and comparisons to Browserify that I used
 
 Useful resources for Babel:
 
+- [Webpack and Babel tutorial](http://blog.xebia.com/unlocking-es2015-features-with-webpack-and-babel/)
 - [What to `npm install`](https://babeljs.io/docs/setup/#webpack)
 
 #### Testing
