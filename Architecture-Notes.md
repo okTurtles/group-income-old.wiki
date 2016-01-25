@@ -37,6 +37,7 @@ Webpack + Babel + Vue resources:
 - [Webpack and Babel tutorial](http://blog.xebia.com/unlocking-es2015-features-with-webpack-and-babel/)
 - [What to `npm install`](https://babeljs.io/docs/setup/#webpack)
 - [`babel-loader` info for Webpack](https://github.com/babel/babel-loader)
+- [Webpack dev server docs](https://webpack.github.io/docs/webpack-dev-server.html)
 
 #### Testing
 
