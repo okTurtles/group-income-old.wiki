@@ -32,6 +32,7 @@ Here are some useful Webpack resources and comparisons to Browserify that I used
 
 - https://github.com/petehunt/webpack-howto
 - http://vuejs.org/guide/application.html
+- https://webpack.github.io/docs/list-of-tutorials.html
 - https://medium.com/@housecor/browserify-vs-webpack-b3d7ca08a0a9
 - https://stackoverflow.com/questions/23605099/should-i-use-browserify-or-webpack-for-lazy-loading-of-dependancies-in-angular-1
 - http://soledadpenades.com/2015/02/20/webpack-vs-browserify/
