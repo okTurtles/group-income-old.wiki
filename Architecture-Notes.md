@@ -31,7 +31,7 @@ Although Browserify seems to have [some advantages as far as Node compatibility 
 
 EDIT: However, Webpack is turning out to be a real PITA for using with multiple `.html` files, so we might go with browserify after all. [This article explains the general problem.](https://caurea.org/2015/09/16/webpack-is-not-a-static-site-generator.html)
 
-*To explore*
+**To explore**
 
 - [browserify handbook](https://github.com/substack/browserify-handbook) (plus [mole](https://caurea.org/2015/09/16/webpack-is-not-a-static-site-generator.html))
 - http://roots.cx/
