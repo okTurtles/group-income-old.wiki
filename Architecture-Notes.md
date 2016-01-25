@@ -49,3 +49,4 @@ Webpack + Babel + Vue resources:
 #### Misc. Useful Things
 
 - [Flexbox](http://tympanus.net/codrops/css_reference/flexbox/) (moar [flexbox](https://philipwalton.github.io/solved-by-flexbox/))
+- [Flexbox + Vue](https://github.com/ericmcdaniel/vue-panel)
