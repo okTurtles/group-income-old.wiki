@@ -57,6 +57,7 @@ Sharing resources across app + .html files:
 
 - [CommonChunks Plugin tutorial](http://jonathancreamer.com/advanced-webpack-part-1-the-commonschunk-plugin/)
 - [exposing globals, importing `node_modules` etc.](https://medium.com/@dtothefp/why-can-t-anyone-write-a-simple-webpack-tutorial-d0b075db35ed)
+- [Multi-entry points](https://webpack.github.io/docs/optimization.html)
 
 #### Testing
 
