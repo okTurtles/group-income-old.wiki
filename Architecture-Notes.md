@@ -50,6 +50,7 @@ Webpack + Babel + Vue resources:
 Avoiding `vue-router` AKA multiple .html files:
 
 - https://github.com/bbrewer97202/webpack-multipage-starter
+- !! https://github.com/markdalgleish/static-site-generator-webpack-plugin
 
 #### Testing
 
