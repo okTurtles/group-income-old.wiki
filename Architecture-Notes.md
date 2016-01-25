@@ -47,7 +47,7 @@ Webpack + Babel + Vue resources:
 - [Webpack + Grunt](https://webpack.github.io/docs/usage-with-grunt.html)
 - [Vue.js + Webpack + Gulp + Vue Loader](https://github.com/rodzzlessa24/vue-webgulp) "It is something similar to the Vuejs [Vue loader example](https://github.com/vuejs/vue-loader-example/) but it uses Gulp."
 
-Avoiding `vue-router` AKA multiple .html files:
+Avoiding [`vue-router`](https://github.com/vuejs/vue-router) AKA using multiple .html files:
 
 - https://github.com/bbrewer97202/webpack-multipage-starter
 - !! https://github.com/markdalgleish/static-site-generator-webpack-plugin
