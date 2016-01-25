@@ -42,6 +42,7 @@ Webpack + Babel + Vue resources:
 - [Electron + Vue + Webpack](https://github.com/bradstewart/electron-boilerplate-vue)
 - [Webpack examples](https://webpack.github.io/docs/examples.html), including [Webpack for normal people AKA Webpack with multiple entry points](https://github.com/webpack/webpack/tree/master/examples/multiple-entry-points)
 - [Webpack path rewriter (to public paths)](https://github.com/skozin/webpack-path-rewriter)
+- [Webpack + Grunt](https://webpack.github.io/docs/usage-with-grunt.html)
 
 #### Testing
 
