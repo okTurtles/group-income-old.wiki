@@ -51,6 +51,7 @@ Avoiding `vue-router` AKA multiple .html files:
 
 - https://github.com/bbrewer97202/webpack-multipage-starter
 - !! https://github.com/markdalgleish/static-site-generator-webpack-plugin
+- [Tutorial for using above StaticSiteGeneratorPlugin](http://jxnblk.com/writing/posts/static-site-generation-with-react-and-webpack/)
 
 Sharing resources across app + .html files:
 
