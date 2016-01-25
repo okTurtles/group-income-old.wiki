@@ -12,6 +12,8 @@ Vue.js Resources:
 - http://vuejs.org/guide/comparison.html
 - http://vuejs.org/guide/application.html (contains notes on Babel + building with Webpack/Browserify)
 - [vue-rx](https://github.com/vuejs/vue-rx) **might make Cycle.js irrelevant** (need to figure this out)
+- http://vuejs.org/guide/plugins.html
+- https://github.com/vuejs/awesome-vue (massive collection of plugins and example apps built with Vue)
 
 Cycle.js Resources:
 
