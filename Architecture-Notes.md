@@ -37,6 +37,10 @@ Here are some useful Webpack resources and comparisons to Browserify that I used
 - http://soledadpenades.com/2015/02/20/webpack-vs-browserify/
 - https://medium.com/@dmikeyanderson/webpack-vs-browserify-by-the-numbers-c5472ba305c
 
+Useful resources for Babel:
+
+- [What to `npm install`](https://babeljs.io/docs/setup/#webpack)
+
 #### Testing
 
 - Backend tests are currently being done directly in Mocha
