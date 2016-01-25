@@ -43,7 +43,7 @@ Webpack + Babel + Vue resources:
 - [Webpack examples](https://webpack.github.io/docs/examples.html), including [Webpack for normal people AKA Webpack with multiple entry points](https://github.com/webpack/webpack/tree/master/examples/multiple-entry-points)
 - [Webpack path rewriter (to public paths)](https://github.com/skozin/webpack-path-rewriter) + [webpack html gen](https://github.com/unbroken-dome/indexhtml-webpack-plugin)
 - [Webpack + Grunt](https://webpack.github.io/docs/usage-with-grunt.html)
-- [Vue.js + Webpack + Gulp + Vue Loader](https://github.com/rodzzlessa24/vue-webgulp) "It is something similar to the Vuejs Vue loader example but it uses Gulp."
+- [Vue.js + Webpack + Gulp + Vue Loader](https://github.com/rodzzlessa24/vue-webgulp) "It is something similar to the Vuejs [Vue loader example](https://github.com/vuejs/vue-loader-example/) but it uses Gulp."
 
 #### Testing
 
