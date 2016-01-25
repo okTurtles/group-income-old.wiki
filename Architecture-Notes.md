@@ -52,6 +52,10 @@ Avoiding `vue-router` AKA multiple .html files:
 - https://github.com/bbrewer97202/webpack-multipage-starter
 - !! https://github.com/markdalgleish/static-site-generator-webpack-plugin
 
+Sharing resources across app + .html files:
+
+- [CommonChunks Plugin tutorial](http://jonathancreamer.com/advanced-webpack-part-1-the-commonschunk-plugin/)
+
 #### Testing
 
 - Backend tests are currently being done directly in Mocha
