@@ -33,7 +33,7 @@ Webpack + Babel + Vue resources:
 - https://github.com/petehunt/webpack-howto
 - http://vuejs.org/guide/application.html
 - https://webpack.github.io/docs/list-of-tutorials.html
-- [`vue-loader` basic tutorial](https://vuejs.github.io/vue-loader/start/tutorial.html) - very good
+- [`vue-loader` basic tutorial](https://vuejs.github.io/vue-loader/start/tutorial.html) - **essential!**
 - [`vue-loader` docs: hot reloading, ES2015 and Babel](https://vuejs.github.io/vue-loader/features/hot-reload.html)
 - [Webpack and Babel tutorial](http://blog.xebia.com/unlocking-es2015-features-with-webpack-and-babel/)
 - [What to `npm install`](https://babeljs.io/docs/setup/#webpack)
