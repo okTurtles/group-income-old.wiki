@@ -37,6 +37,11 @@ Here are some useful Webpack resources and comparisons to Browserify that I used
 - http://soledadpenades.com/2015/02/20/webpack-vs-browserify/
 - https://medium.com/@dmikeyanderson/webpack-vs-browserify-by-the-numbers-c5472ba305c
 
+#### Testing
+
+- Back end tests are currently being done directly in Mocha
+- Front end tests can use [Nightmare](http://www.nightmarejs.org/) and/or [Karma](https://karma-runner.github.io) (which the `vue-cli` webpack demo gives an example of)
+
 #### Misc. Useful Things
 
 - [Flexbox](http://tympanus.net/codrops/css_reference/flexbox/) (moar [flexbox](https://philipwalton.github.io/solved-by-flexbox/))
