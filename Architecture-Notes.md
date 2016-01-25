@@ -29,6 +29,8 @@ Alternatively, we could go full [Elm](http://elm-lang.org/), but that seems a bi
 
 Although Browserify seems to have [some advantages as far as Node compatibility goes](https://mattdesl.svbtle.com/browserify-vs-webpack), Webpack seems to be winning people's favor [[1](https://medium.com/@housecor/browserify-vs-webpack-b3d7ca08a0a9) [2](https://stackoverflow.com/questions/23605099/should-i-use-browserify-or-webpack-for-lazy-loading-of-dependancies-in-angular-1) [3](http://soledadpenades.com/2015/02/20/webpack-vs-browserify/) [4](https://medium.com/@dmikeyanderson/webpack-vs-browserify-by-the-numbers-c5472ba305c)]. Since Webpack doesn't seem to have any *major* downsides, has received praise from various folks, doesn't require grunt/gulp, and because [Vue.js recommends it](http://vuejs.org/guide/application.html).
 
+EDIT: However, Webpack is turning out to be a real PITA for using with multiple `.html` files, so we might go with browserify after all. [This article explains the general problem.](https://caurea.org/2015/09/16/webpack-is-not-a-static-site-generator.html)
+
 Webpack + Babel + Vue resources:
 
 - https://github.com/petehunt/webpack-howto
