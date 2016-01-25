@@ -39,6 +39,7 @@ Webpack + Babel + Vue resources:
 - [What to `npm install`](https://babeljs.io/docs/setup/#webpack)
 - [`babel-loader` info for Webpack](https://github.com/babel/babel-loader)
 - [Webpack dev server docs](https://webpack.github.io/docs/webpack-dev-server.html) **(includes tips on how to [combine with an API backend server](https://webpack.github.io/docs/webpack-dev-server.html#combining-with-an-existing-server))**
+- [Electron + Vue + Webpack](https://github.com/bradstewart/electron-boilerplate-vue)
 
 #### Testing
 
