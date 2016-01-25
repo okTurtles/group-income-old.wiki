@@ -14,6 +14,7 @@ Vue.js Resources:
 - [vue-rx](https://github.com/vuejs/vue-rx) **might make Cycle.js irrelevant** (need to figure this out)
 - http://vuejs.org/guide/plugins.html
 - https://github.com/vuejs/awesome-vue (massive collection of plugins and example apps built with Vue)
+- **[security issues with prior versions](https://code.google.com/p/mustache-security/wiki/VueJS)**
 
 Cycle.js Resources:
 
