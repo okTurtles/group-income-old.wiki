@@ -39,4 +39,4 @@ Here are some useful Webpack resources and comparisons to Browserify that I used
 
 #### Misc. Useful Things
 
-- [Flexbox](http://tympanus.net/codrops/css_reference/flexbox/)
+- [Flexbox](http://tympanus.net/codrops/css_reference/flexbox/) (moar [flexbox](https://philipwalton.github.io/solved-by-flexbox/))
