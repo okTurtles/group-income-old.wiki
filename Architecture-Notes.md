@@ -15,6 +15,7 @@ Vue.js Resources:
 - http://vuejs.org/guide/plugins.html
 - https://github.com/vuejs/awesome-vue (massive collection of plugins and example apps built with Vue)
 - **[security issues with prior versions](https://code.google.com/p/mustache-security/wiki/VueJS)**
+- **[Vue TodoMVC — excellent example of .html integration!](https://github.com/vuejs/vue/blob/dev/examples/todomvc/index.html)
 
 Cycle.js Resources:
 
