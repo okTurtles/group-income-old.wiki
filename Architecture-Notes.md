@@ -4,7 +4,7 @@ We are focusing on a simplified version of GI first, and it will likely be relea
 
 Written in JavaScript ES7 (for `async`/`await`; no callbacks!), converted with [Babel](https://babeljs.io/).
 
-Uses [Vue.js](http://vuejs.org/) and (possibly) [Cycle.js](http://cycle.js.org/) frameworks.
+Uses [Vue.js](http://vuejs.org/) ~~and (possibly) [Cycle.js](http://cycle.js.org/) frameworks.~~
 
 Vue.js Resources:
 
