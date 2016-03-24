@@ -79,3 +79,4 @@ Sharing resources across app + .html files:
 - [Flexbox](http://tympanus.net/codrops/css_reference/flexbox/) (moar [flexbox](https://philipwalton.github.io/solved-by-flexbox/))
 - [Flexbox + Vue](https://github.com/ericmcdaniel/vue-panel)
 - [Bulma!](http://bulma.io/) - Lightweight modern CSS framework that uses Flexbox (great alt. to bootstrap!)
+- [Flexbox is entirely logical (almost)](https://paulrobertlloyd.com/2016/03/logical_flexbox)
